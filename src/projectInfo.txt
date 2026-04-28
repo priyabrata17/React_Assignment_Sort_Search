@@ -1,0 +1,7 @@
+Search with Sorting :- 
+API: https://jsonplaceholder.typicode.com/users?name_like=${query} 
+Scope: 
+ - Fetch search results from API. 
+ - Add sorting feature (by name/id). 
+ - Learn client-side sorting of fetched data. 
+ Practice: controlled sorting dropdown + useEffect trigger.
